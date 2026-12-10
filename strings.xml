@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ULTRON</string>
+    <string name="accessibility_service_label">ULTRON Phone Control</string>
+    <string name="accessibility_service_description">Allows ULTRON to open apps, tap buttons, scroll, and navigate your Android phone by voice.</string>
+</resources>
